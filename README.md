@@ -1,6 +1,6 @@
 # Public Impact
 
-Wir machen Komplexes sichtbar: Erklärvideos, Datenvisualisierung und Expertenpositionierung für alles, was schwer zu erklären ist. Hier zeigen wir offen, wie unsere Videos mit KI entstehen: je Projekt ein Repository mit Ablauf, Prompts und Lehren zum Nachbauen. Dazu Skills für Filmemacher, die du in Claude Code installierst.
+Wir machen Komplexes sichtbar: KI-Videoschnitt für Short-Form, Clipping und Datenvisualisierung. Hier zeigen wir offen, wie unsere Videos mit KI entstehen: je Projekt ein Repository mit Ablauf, Prompts und Lehren zum Nachbauen. Dazu Skills für Filmemacher, die du in Claude Code installierst.
 
 <table>
   <tr>
